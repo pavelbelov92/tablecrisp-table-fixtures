@@ -1,0 +1,4 @@
+Record,Formula Payload,Phone,Notes
+1,=CMD|' /C calc'!A0,+1-800-555-0199,"Line 1
+Line 2 with ""quoted"" text"
+2,@SUM(1+1)*cmd|' /C calc'!A0,00441234567890,"Contains NBSP and zero-width chars"
